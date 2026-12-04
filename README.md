@@ -18,7 +18,7 @@ NW-flex aligns reads without assuming a fixed number of repeats,
 finding an optimal alignment over all candidate repeat lengths
 in a single pass.
 
-> **Preprint**: https://doi.org/10.64898/2025.12.22.695990
+> **Paper:** [Flexible-block sequence alignment for short tandem repeats](https://doi.org/10.1093/nargab/lqag141) — *NAR Genomics and Bioinformatics* (2026)
 
 ## Key Features
 
@@ -393,7 +393,12 @@ nwflex/
 
 ## Citation
 
-*[Citation information will be added upon publication]*
+If you use NW-flex in your research, please cite:
+
+> Yu, Z. and Levy, D. (2026).
+> [Flexible-block sequence alignment for short tandem repeats](https://doi.org/10.1093/nargab/lqag141).
+> *NAR Genomics and Bioinformatics*, **8**(4), lqag141.
+> https://doi.org/10.1093/nargab/lqag141
 
 ## License
 
